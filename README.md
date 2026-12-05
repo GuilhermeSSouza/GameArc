@@ -1,5 +1,5 @@
 # Privacy Policy
-
+<meta name="google-site-verification" content="cqpB6vnCuhA-qUiH7IbWmUblO6bdSrqErmuHtr1jwfU" />
 This app does not collect, store, or request any personal information from users.  
 It is completely free to use for all ages and is designed with transparency and safety in mind.  
 
